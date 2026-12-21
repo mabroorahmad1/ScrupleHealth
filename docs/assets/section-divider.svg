@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Section separator">
+  <defs>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle base track -->
+  <line x1="40" y1="14" x2="1160" y2="14" stroke="url(#track)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Sweeping pulse beam -->
+  <rect x="-260" y="12.5" width="260" height="3" rx="1.5" fill="url(#beam)">
+    <animate attributeName="x" from="-260" to="1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center medical diamond node -->
+  <g transform="translate(600, 14)">
+    <polygon points="0,-7 7,0 0,7 -7,0" fill="#0EA5E9" opacity="0.9">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/>
+    </polygon>
+    <circle r="2.2" fill="#E0F2FE"/>
+  </g>
+</svg>

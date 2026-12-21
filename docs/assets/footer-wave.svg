@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#waveGrad)" opacity="0.28">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,45 C240,85 480,5 720,45 C960,85 1100,25 1200,45 L1200,100 L0,100 Z;
+              M0,55 C240,15 480,85 720,35 C960,5 1100,70 1200,50 L1200,100 L0,100 Z;
+              M0,45 C240,85 480,5 720,45 C960,85 1100,25 1200,45 L1200,100 L0,100 Z"/>
+  </path>
+
+  <path fill="url(#waveGrad)" opacity="0.65">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,60 C200,30 420,90 660,55 C900,20 1060,75 1200,55 L1200,100 L0,100 Z;
+              M0,50 C200,85 420,30 660,65 C900,85 1060,30 1200,60 L1200,100 L0,100 Z;
+              M0,60 C200,30 420,90 660,55 C900,20 1060,75 1200,55 L1200,100 L0,100 Z"/>
+  </path>
+</svg>

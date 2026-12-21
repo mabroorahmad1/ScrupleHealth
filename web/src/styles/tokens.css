@@ -1,0 +1,52 @@
+/*
+  Scruple Health tokens. Hue 264 (royal blue) tints every neutral slightly.
+  Light theme only. Components consume semantic tokens only (see @theme in globals.css).
+*/
+:root {
+  --neutral-0: oklch(0.996 0.002 264);
+  --neutral-50: oklch(0.984 0.004 264);
+  --neutral-100: oklch(0.964 0.006 264);
+  --neutral-200: oklch(0.92 0.008 264);
+  --neutral-300: oklch(0.862 0.01 264);
+  --neutral-500: oklch(0.56 0.014 264);
+  --neutral-600: oklch(0.46 0.014 264);
+  --neutral-800: oklch(0.28 0.012 264);
+  --neutral-900: oklch(0.21 0.01 264);
+  --neutral-950: oklch(0.16 0.01 264);
+
+  --ground: var(--neutral-50);
+  --surface: var(--neutral-0);
+  --sunken: var(--neutral-100);
+  --ink: var(--neutral-950);
+  --ink-muted: var(--neutral-600);
+  --line: color-mix(in oklab, var(--neutral-950) 9%, transparent);
+  --line-strong: color-mix(in oklab, var(--neutral-950) 18%, transparent);
+
+  --accent: #1d4ed8;
+  --accent-strong: #1e40af;
+  --accent-soft: oklch(0.955 0.025 264);
+  /* Deep navy: auth showcase, app frame, sidebar, hero chart card. */
+  --deep: oklch(0.21 0.045 264);
+  /* Accent tuned for contrast on --deep (charts, highlights on navy). */
+  --accent-bright: oklch(0.72 0.14 262);
+  --on-accent: oklch(0.995 0.002 264);
+
+  --danger: oklch(0.52 0.18 27);
+  --danger-bright: oklch(0.72 0.17 24);
+  --danger-soft: oklch(0.955 0.03 27);
+  --warning: oklch(0.5 0.11 65);
+  --warning-soft: oklch(0.96 0.045 80);
+
+  /* Modern minimal layered shadow tokens (top-down soft ambient + key light) */
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.04), 0 1px 2px -1px rgb(0 0 0 / 0.03);
+  --shadow-card-hover: 0 12px 28px -6px rgb(0 0 0 / 0.09), 0 4px 8px -3px rgb(0 0 0 / 0.04);
+  --shadow-panel: 0 1px 3px 0 rgb(0 0 0 / 0.03), 0 1px 2px -1px rgb(0 0 0 / 0.02);
+  --shadow-panel-hover: 0 8px 20px -4px rgb(0 0 0 / 0.06), 0 2px 5px -2px rgb(0 0 0 / 0.03);
+  --shadow-float: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 20px 25px -5px rgb(0 0 0 / 0.08);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+
+  color-scheme: light;
+}
